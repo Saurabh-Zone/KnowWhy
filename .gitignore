@@ -1,0 +1,47 @@
+# --- Secrets & Environment (NEVER commit these) ---
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# --- Local RAG Data & User Uploads ---
+chroma_db/
+uploads/
+temp_audio/
+logs/
+*.db
+*.sqlite
+*.sqlite3
+*.wav
+*.mp3
+*.m4a
+
+# --- Node / Frontend ---
+node_modules/
+ui/dist/
+ui/.vite/
+
+# --- Packaging / Windows Builds ---
+build/
+dist/
+installer/output/
+*.exe
+*.msi
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
